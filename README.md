@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |k.devaprasath | **Reg. No.:** |26005902 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |24/11/2026 | **Batch / Section:** |19EE305 |
 
  ---
 
@@ -87,26 +87,25 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |200 |1190 |
+| 2 |180 |1080 |
+| 3 |160 |950 |
+| 4 |140 |825 |
+| 5 |120 |690 |
+| 6 |100 |580 |
+
 
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
-|:---:|:---:|:---:|
+|:-1--:|:1.2---:|:--220-:|
 | 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
+| 2 |2.8 | 212|
+| 3 |3.2 |208 |
+| 4 |3.6 | 205|
+| 5 |5.5 | 200|
+| 6 |7 |195 |
+| 7 |8.1 |189 |
 | 8 | | |
 
 ## FORMULA
